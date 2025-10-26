@@ -1,0 +1,2 @@
+# Dise-o-de-Aplicacion-web-de-Administraci-n-de-Registros-de-control-
+ Sistema web de Administración servir Registros, con Formulario Login, Módulo de Registros de Asistencias, Módulo de Registros de Tareas, Módulo de Biblioteca virtual con buscador de información, Módulo de Gestión de Archivos, Módulo de Cajero automático de Cuenta Bancaria Realizado en Visual Studio con base de datos SQL server para IESTP Trujillo 
